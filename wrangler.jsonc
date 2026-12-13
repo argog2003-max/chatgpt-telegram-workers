@@ -33,4 +33,7 @@
     // validation. Cloudflare Workers Builds replaces it via the DEPLOY_KV_NAMESPACE_ID
     // build variable; CLI deploys replace it with a real id here.
     "kv_namespaces": [{ "binding": "DATABASE", "id": "5df867e7f3d344a9b63ef1b503df4c8f" }],
+"vars": {
+CHAT_GROUP_WHITE_LIST": "-5520179968"
+}
 }
